@@ -92,5 +92,5 @@ docker compose ps показывает фактическое состояние
 Ошибка и её исправление
 Намеренно задан неверный порт в API_URL (http://api:9999) — web отвечал 503, в логах Connection refused. Причина найдена по логам, порт возвращён на рабочий, конфигурация перезапущена.
 
-Использованные источники и помощь, в том числе ИИ
-Материалы курса и шаблон отчёта; вывод команд docker compose ps, docker build, docker image inspect, docker push, docker pull, docker compose logs. ИИ использован для оформления отчёта по шаблону.
+### Использованные источники и помощь, в том числе ИИ
+**Материалы курса и шаблон отчёта; вывод команд docker compose ps, docker build, docker image inspect, docker push, docker pull, docker compose logs. ИИ использован для оформления отчёта по шаблону.**
